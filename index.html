@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portfolio | Prabesh</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav id="navbar">
+      <h2 class="logo">MyPortfolio</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="sec" id="home">
+      <h1><span style="font-size: 80px">Hello, I am</span></h1>
+      <h1><span style="font-size: 130px">Prabesh Shakya</span></h1>
+      <h3>
+        Currently pursuing a BCA degree, I am passionate about<br />
+        developing games and software applications.
+      </h3>
+    </section>
+    <!-- About Section -->
+    <section class="sec" id="about">
+      <h2 class="edu">Academic Profile</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h3>SEE</h3>
+            <span>2022</span>
+            <p>GPA: 3.62</p>
+            <p>Oxford Secondary School</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h3>SLC</h3>
+            <span>2022 - 2024</span>
+            <p>GPA: 3.78</p>
+            <p>Oxford Secondary School</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h3>Bachelor of Computer Application(BCA)</h3>
+            <span>2024 - Present</span>
+            <p>GPA: --</p>
+            <p>Pokhara University</p>
+          </div>
+        </div>
+      </div>
+
+      <!--Skill Container-->
+
+      <h2 class="skil">Skills</h2>
+
+      <div class="skill">
+        <p>HTML <span>70%</span></p>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 70%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>CSS <span>40%</span></p>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 40%"></div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript <span>20%</span></p>
+        <div class="skill-bar">
+          <div class="skill-fill" style="width: 20%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="sec" id="contact">
+      <h2>Contact Me</h2>
+      <div class="container">
+        <div class="form">
+          <form id="contactForm" method="get">
+            <input type="text" id="name" placeholder="Name" />
+            <input type="email" placeholder="Email" required />
+            <textarea id="msg" placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+
+        <ul class="links">
+          <li>
+            <a href="https://www.facebook.com/shakya062" target="_blank"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/shakya062" target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </li>
+          <li>
+            <a href="https://www.liden.com/shakya062" target="_blank"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!--Footer-->
+
+    <footer>
+      <p>&copy; 2026 Prabesh Shakya. All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        $("#contactForm").submit(function (e) {
+          e.preventDefault();
+
+          var name = $("#name").val().trim();
+          var msg = $("#msg").val().trim();
+
+          if (name === "") {
+            alert("Please enter your name!");
+            return false;
+          }
+
+          if (msg === "") {
+            alert("Please enter your message!");
+            return false;
+          }
+
+          alert("Form submitted successfully!");
+        });
+      });
+    </script>
+  </body>
+</html>
